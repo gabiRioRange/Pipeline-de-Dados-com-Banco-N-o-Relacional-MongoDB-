@@ -4,3 +4,8 @@ uvicorn
 python-dotenv
 rich
 faker
+pydantic
+pytest
+tenacity
+python-jose[cryptography]
+passlib[bcrypt]
